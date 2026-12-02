@@ -1,0 +1,83 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: #121826;
+  color: #f8fafc;
+}
+
+.game-container {
+  width: 90%;
+  max-width: 460px;
+  background: #1e293b;
+  padding: 24px;
+  border-radius: 14px;
+  text-align: center;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+}
+
+.hud {
+  display: flex;
+  justify-content: space-between;
+  margin: 16px 0 10px;
+  padding: 10px 14px;
+  background: #0f172a;
+  border-radius: 8px;
+}
+
+#status {
+  margin-bottom: 14px;
+  color: #cbd5e1;
+  min-height: 22px;
+}
+
+.arena {
+  position: relative;
+  height: 240px;
+  background: #0f172a;
+  border: 2px dashed #334155;
+  border-radius: 10px;
+  margin-bottom: 16px;
+  overflow: hidden;
+}
+
+.target {
+  position: absolute;
+  padding: 10px 14px;
+  border: none;
+  border-radius: 8px;
+  background: #22c55e;
+  color: #052e16;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.target:hover {
+  background: #4ade80;
+}
+
+.primary-btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  background: #3b82f6;
+  color: white;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.primary-btn:hover {
+  background: #2563eb;
+}
+
+.hidden {
+  display: none;
+}
